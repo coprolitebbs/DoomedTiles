@@ -35,7 +35,7 @@
 #include "fairy.h"
 #include "posix_funcs.h"
 
-#define DEFAULT_STORY "snow_white.txt"
+#define DEFAULT_STORY "snow_white_kids.txt"
 
 //Какие действия шага показывать игроку.
 //Возвращает количество видимых действий и их индексы через idx
